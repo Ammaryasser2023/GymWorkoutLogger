@@ -61,11 +61,11 @@
                             android:layout_height="wrap_content"
                             android:layout_gravity="bottom|end"
                             android:contentDescription="Pick Profile Picture"
+                            app:backgroundTint="@color/white"
                             app:fabCustomSize="32dp"
                             app:maxImageSize="18dp"
                             app:srcCompat="@drawable/ic_camera"
-                            app:tint="@color/purple_700"
-                            app:backgroundTint="@color/white" />
+                            app:tint="@color/purple_700" />
                     </FrameLayout>
 
                     <LinearLayout
@@ -113,7 +113,6 @@
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toBottomOf="@id/layoutNameRow" />
 
-<<<<<<< HEAD
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btnOpenCalorieCalculator"
                         style="@style/Widget.Material3.Button.TonalButton"
@@ -128,8 +127,6 @@
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toBottomOf="@id/tvUserSubtitle" />
 
-=======
->>>>>>> origin/main
                 </androidx.constraintlayout.widget.ConstraintLayout>
             </com.google.android.material.card.MaterialCardView>
 
