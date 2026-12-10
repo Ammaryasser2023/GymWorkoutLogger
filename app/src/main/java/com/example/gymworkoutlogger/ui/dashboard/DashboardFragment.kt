@@ -71,7 +71,6 @@ class DashboardFragment : Fragment() {
                 }
             }
         }
-<<<<<<< HEAD
 
         binding.btnOpenHiitTimer.setOnClickListener {
             launchHiitTimerCompanion()
@@ -90,8 +89,6 @@ class DashboardFragment : Fragment() {
                 Toast.LENGTH_LONG
             ).show()
         }
-=======
->>>>>>> origin/main
     }
 
     private fun observeViewModel() {
