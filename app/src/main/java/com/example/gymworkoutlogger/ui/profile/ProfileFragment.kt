@@ -91,6 +91,7 @@ class ProfileFragment : Fragment() {
         binding.btnEditName.setOnClickListener {
             showEditNameDialog(viewModel.userName.value)
         }
+<<<<<<< HEAD
 
         binding.btnOpenCalorieCalculator.setOnClickListener {
             launchCalorieCalculatorCompanion()
@@ -109,6 +110,8 @@ class ProfileFragment : Fragment() {
                 Toast.LENGTH_LONG
             ).show()
         }
+=======
+>>>>>>> origin/main
     }
 
     private fun setupTabs() {
