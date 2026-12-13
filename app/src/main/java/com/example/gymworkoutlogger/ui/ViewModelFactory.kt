@@ -7,6 +7,7 @@ import androidx.lifecycle.ViewModelProvider
 import com.example.gymworkoutlogger.data.database.AppDatabase
 import com.example.gymworkoutlogger.data.repository.GymRepository
 import com.example.gymworkoutlogger.data.repository.GymRepositoryImpl
+import com.example.gymworkoutlogger.ui.assistant.AssistantViewModel
 import com.example.gymworkoutlogger.ui.dashboard.DashboardViewModel
 import com.example.gymworkoutlogger.ui.exercise.ExerciseViewModel
 import com.example.gymworkoutlogger.ui.history.HistoryViewModel
@@ -35,6 +36,9 @@ class ViewModelFactory(
             }
             modelClass.isAssignableFrom(WorkoutLoggerViewModel::class.java) -> {
                 WorkoutLoggerViewModel(repository) as T
+            }
+            modelClass.isAssignableFrom(AssistantViewModel::class.java) -> {
+                AssistantViewModel(repository, context) as T
             }
             else -> throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
         }

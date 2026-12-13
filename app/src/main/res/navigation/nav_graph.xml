@@ -35,6 +35,12 @@
         tools:layout="@layout/fragment_profile" />
 
     <fragment
+        android:id="@+id/assistantFragment"
+        android:name="com.example.gymworkoutlogger.ui.assistant.AssistantFragment"
+        android:label="AI Coach"
+        tools:layout="@layout/fragment_assistant" />
+
+    <fragment
         android:id="@+id/activeWorkoutFragment"
         android:name="com.example.gymworkoutlogger.ui.workout.ActiveWorkoutFragment"
         android:label="Active Workout">
