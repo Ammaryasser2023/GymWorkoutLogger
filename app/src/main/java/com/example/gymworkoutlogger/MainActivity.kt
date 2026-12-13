@@ -52,6 +52,11 @@ class MainActivity : AppCompatActivity() {
                     binding.ivBreadcrumbIcon.setImageResource(R.drawable.ic_history)
                     binding.tvBreadcrumbPath.text = "Workout History"
                 }
+                R.id.assistantFragment -> {
+                    binding.btnBreadcrumbBack.visibility = View.GONE
+                    binding.ivBreadcrumbIcon.setImageResource(R.drawable.ic_assistant)
+                    binding.tvBreadcrumbPath.text = "AI Coach"
+                }
                 R.id.profileFragment -> {
                     binding.btnBreadcrumbBack.visibility = View.GONE
                     binding.ivBreadcrumbIcon.setImageResource(R.drawable.ic_person)

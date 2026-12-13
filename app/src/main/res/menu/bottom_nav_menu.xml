@@ -13,6 +13,10 @@
         android:icon="@drawable/ic_history"
         android:title="@string/title_history" />
     <item
+        android:id="@+id/assistantFragment"
+        android:icon="@drawable/ic_assistant"
+        android:title="Coach" />
+    <item
         android:id="@+id/profileFragment"
         android:icon="@drawable/ic_person"
         android:title="Profile" />
