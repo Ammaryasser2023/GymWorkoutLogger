@@ -245,14 +245,15 @@ class WorkoutLoggerViewModelTest {
         viewModel.addSetToExercise(10L)
 
         verify(mockRepository, times(1)).logSet(
-            WorkoutSet(
-                workoutSessionId = 1L,
-                exerciseId = 10L,
-                setNumber = 2,
-                weightKg = 80.0,
-                reps = 6,
-                isCompleted = false
-            )
+            argThat { set ->
+                set.workoutSessionId == 1L &&
+                        set.exerciseId == 10L &&
+                        set.setNumber == 2 &&
+                        set.weightKg == 80.0 &&
+                        set.reps == 6 &&
+                        !set.isCompleted &&
+                        set.timestamp > 0
+            }
         )
         Unit
     }
