@@ -19,12 +19,14 @@ extension ActivityLevelExtension on ActivityLevel {
         return 'Moderately Active (3-5 days/wk)';
       case ActivityLevel.active:
         return 'Very Active (6-7 days/wk)';
+
       case ActivityLevel.veryActive:
         return 'Extra Active (Physical job/2x day)';
     }
   }
 
   double get multiplier {
+
     switch (this) {
       case ActivityLevel.sedentary:
         return 1.2;
@@ -34,6 +36,7 @@ extension ActivityLevelExtension on ActivityLevel {
         return 1.55;
       case ActivityLevel.active:
         return 1.725;
+        
       case ActivityLevel.veryActive:
         return 1.9;
     }

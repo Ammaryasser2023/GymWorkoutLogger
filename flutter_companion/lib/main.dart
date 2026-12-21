@@ -11,6 +11,7 @@ void main() {
 class GymCompanionApp extends StatefulWidget {
   const GymCompanionApp({super.key});
 
+
   @override
   State<GymCompanionApp> createState() => _GymCompanionAppState();
 }

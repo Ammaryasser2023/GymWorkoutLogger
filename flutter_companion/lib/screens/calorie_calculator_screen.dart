@@ -8,6 +8,7 @@ class CalorieCalculatorScreen extends StatefulWidget {
   State<CalorieCalculatorScreen> createState() => _CalorieCalculatorScreenState();
 }
 
+
 class _CalorieCalculatorScreenState extends State<CalorieCalculatorScreen> {
   final _formKey = GlobalKey<FormState>();
 

@@ -8,6 +8,7 @@ class HiitPreset {
   final int totalRounds;
 
   const HiitPreset({
+    
     required this.id,
     required this.name,
     required this.workSeconds,
