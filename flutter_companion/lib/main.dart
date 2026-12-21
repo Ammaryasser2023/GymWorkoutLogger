@@ -8,6 +8,8 @@ void main() {
   runApp(const GymCompanionApp());
 }
 
+/// Main entry point for the Gym Companion Flutter application.
+/// Manages top-level navigation, deep links handling, and app theming.
 class GymCompanionApp extends StatefulWidget {
   const GymCompanionApp({super.key});
 
